@@ -1,6 +1,5 @@
-# Publish this repository's data: built by the pipeline in
-# oceansensing/oceansensing.github.io, which keeps its documentation.
-# Secrets: PIPELINES_SSH_KEY, R2_ACCESS_KEY_ID, R2_ENDPOINT, R2_SECRET_ACCESS_KEY.
+# Publish this repository's data: built by the ocean map's pipeline, which keeps its documentation.
+# Secrets: PIPELINES_DEPLOY_KEY, R2_ACCESS_KEY_ID, R2_ENDPOINT, R2_SECRET_ACCESS_KEY.
 
 name: Publish
 
@@ -36,17 +35,17 @@ jobs:
         id: pipelines
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: oceansensing/oceansensing.github.io
+          repository: truedichotomy/ocean-backend
           ref: main
           path: site
-          ssh-key: ${{ secrets.PIPELINES_SSH_KEY }}
+          ssh-key: ${{ secrets.PIPELINES_DEPLOY_KEY }}
       - name: Say why the pipelines could not be checked out
         if: failure() && steps.pipelines.outcome == 'failure'
         run: |
-          echo "::error title=Cannot read the pipelines::Could not check out oceansensing/oceansensing.github.io. Read the step log first - the causes look alike."
-          echo "::error title=If the log says 'error in libcrypto'::The key could not be PARSED - almost always a missing trailing newline on PIPELINES_SSH_KEY. Re-paste the whole file (pbcopy < keyfile), or set it with gh secret set < keyfile."
-          echo "::error title=If the log says only 'Permission denied (publickey)'::The public half is missing from the site repository's Deploy keys page, was revoked, or does not match."
-          echo "::error title=If the log says 'Repository not found'::The secret is unset or empty, so the checkout fell back to GITHUB_TOKEN, which holds no grant on the site repository."
+          echo "::error title=Cannot read the pipelines::Could not check out the ocean map's pipeline. Read the step log first - the causes look alike."
+          echo "::error title=If the log says 'error in libcrypto'::The key could not be PARSED - almost always a missing trailing newline on PIPELINES_DEPLOY_KEY. Re-paste the whole file (pbcopy < keyfile), or set it with gh secret set < keyfile."
+          echo "::error title=If the log says only 'Permission denied (publickey)'::The public half is missing from the pipeline repository's Deploy keys page, was revoked, or does not match."
+          echo "::error title=If the log says 'Repository not found'::The secret is unset or empty, so the checkout fell back to GITHUB_TOKEN, which holds no grant on the pipeline repository."
       - name: Check out the last publish
         continue-on-error: true
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -127,10 +126,10 @@ jobs:
       - name: Check out the publish script
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: oceansensing/oceansensing.github.io
+          repository: truedichotomy/ocean-backend
           path: code
           sparse-checkout: pipeline
-          ssh-key: ${{ secrets.PIPELINES_SSH_KEY }}
+          ssh-key: ${{ secrets.PIPELINES_DEPLOY_KEY }}
       - name: Download the built site
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
