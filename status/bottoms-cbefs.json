@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "bottoms-cbefs",
+ "title": "CBEFS bottom salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T13:13:32Z",
+ "updated": "2026-12-05T01:16:28Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-04T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "bottoms-cbefs.json": {
+   "bytes": 776236,
+   "sha256": "f4fbcd18b83905289379458dc06240079794e39162e776bfaf1623fbc86340c4"
+  },
+  "bottoms-cbefs.v20261205T1200Z.json": {
+   "bytes": 775497
+  }
+ }
+}

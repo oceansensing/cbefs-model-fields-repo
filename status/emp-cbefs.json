@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "emp-cbefs",
+ "title": "CBEFS evaporation less rain",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T13:13:32Z",
+ "updated": "2026-12-05T01:16:28Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-04T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "emp-cbefs.json": {
+   "bytes": 805504,
+   "sha256": "2062e6eed8b9c32c8d815644b72a78eeccd5d6e58abe0c891c676524d50e918b"
+  },
+  "emp-cbefs.v20261205T1200Z.json": {
+   "bytes": 804781
+  }
+ }
+}
