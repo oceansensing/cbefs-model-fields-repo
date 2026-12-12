@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "product": "temp-cbefs",
+ "title": "CBEFS temperature at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T13:15:47Z",
+ "updated": "2026-12-12T01:21:18Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "temp-cbefs-0m.json": {
+   "bytes": 769345,
+   "sha256": "2bac90b0e551d0f64b201409d576e21ec89c06e730b7dc6a0583552b0a92ffc5"
+  },
+  "temp-cbefs-0m.v20261212T1200Z.json": {
+   "bytes": 768595
+  },
+  "temp-cbefs-10m.json": {
+   "bytes": 761063,
+   "sha256": "637a05db120c536f268d4acd30119363cef0ac40287e0c7ee65a4f690cd09f88"
+  },
+  "temp-cbefs-10m.v20261212T1200Z.json": {
+   "bytes": 760309
+  },
+  "temp-cbefs-11m.json": {
+   "bytes": 758691,
+   "sha256": "016c573b3b06aa97a543101f2863180d2d6689614604ded44866cfc7459059e1"
+  },
+  "temp-cbefs-11m.v20261212T1200Z.json": {
+   "bytes": 757937
+  },
+  "temp-cbefs-13m.json": {
+   "bytes": 755582,
+   "sha256": "5c834ba80da2402b0d7fd40a95f95870a3af35d9a3308f1b1a8c888b0264849c"
+  },
+  "temp-cbefs-13m.v20261212T1200Z.json": {
+   "bytes": 754828
+  },
+  "temp-cbefs-16m.json": {
+   "bytes": 752928,
+   "sha256": "1cd6ef94531d8bac2c8a35deb54d95c23389cd0538f5ec85bbd3287a29022151"
+  },
+  "temp-cbefs-16m.v20261212T1200Z.json": {
+   "bytes": 752174
+  },
+  "temp-cbefs-18m.json": {
+   "bytes": 750290,
+   "sha256": "fd82fa106a2646c3c220979de641b2b85cc30972f54a669e7addfc14aa29bdbd"
+  },
+  "temp-cbefs-18m.v20261212T1200Z.json": {
+   "bytes": 749536
+  },
+  "temp-cbefs-22m.json": {
+   "bytes": 747527,
+   "sha256": "27a2ebfa98f4c9c4419500d16e7c337739083f45fcb204b4ac75bcc2698b6908"
+  },
+  "temp-cbefs-22m.v20261212T1200Z.json": {
+   "bytes": 746773
+  },
+  "temp-cbefs-25m.json": {
+   "bytes": 744714,
+   "sha256": "6aa0e6b1eb3df1adb68326bb1781853b61235d8657d0948847928513cd072f20"
+  },
+  "temp-cbefs-25m.v20261212T1200Z.json": {
+   "bytes": 743960
+  },
+  "temp-cbefs-29m.json": {
+   "bytes": 741147,
+   "sha256": "f661370582e4c8bb7dfe0aca2530e2e29de372367db894411e5661485ecb8574"
+  },
+  "temp-cbefs-29m.v20261212T1200Z.json": {
+   "bytes": 740393
+  },
+  "temp-cbefs-2m.json": {
+   "bytes": 769827,
+   "sha256": "d5a0c52f6e3f7bab2d5008dea0cc95d2b001c829de693da98bf047c540d63870"
+  },
+  "temp-cbefs-2m.v20261212T1200Z.json": {
+   "bytes": 769077
+  },
+  "temp-cbefs-34m.json": {
+   "bytes": 737918,
+   "sha256": "d907a1cf546f3397e058400bdcef32c138362be09c5ed28b670626c6ea513690"
+  },
+  "temp-cbefs-34m.v20261212T1200Z.json": {
+   "bytes": 737164
+  },
+  "temp-cbefs-3m.json": {
+   "bytes": 769871,
+   "sha256": "51911607106da1fdf70f0aed2824f3d04f7acaec99cc9ded083f34678a2e6289"
+  },
+  "temp-cbefs-3m.v20261212T1200Z.json": {
+   "bytes": 769121
+  },
+  "temp-cbefs-40m.json": {
+   "bytes": 737006,
+   "sha256": "94ec5a8ddd73f866e93baf23d13f1a62a301c3cc02a3854e006ae961dc7fad7d"
+  },
+  "temp-cbefs-40m.v20261212T1200Z.json": {
+   "bytes": 736252
+  },
+  "temp-cbefs-4m.json": {
+   "bytes": 769257,
+   "sha256": "7aecf0a96c406d53bb1f9b3c20152c30a6b9c683e488e482ea236ea1b65ae165"
+  },
+  "temp-cbefs-4m.v20261212T1200Z.json": {
+   "bytes": 768507
+  },
+  "temp-cbefs-5m.json": {
+   "bytes": 767867,
+   "sha256": "cef03109f605e2417607d1de73e511c41bead2dfc8fe4cf995621fd41099c583"
+  },
+  "temp-cbefs-5m.v20261212T1200Z.json": {
+   "bytes": 767117
+  },
+  "temp-cbefs-6m.json": {
+   "bytes": 765631,
+   "sha256": "bef6f3c454566680fa90bff93eae935c190a98bf851264544720eb71a61bf9e5"
+  },
+  "temp-cbefs-6m.v20261212T1200Z.json": {
+   "bytes": 764881
+  },
+  "temp-cbefs-8m.json": {
+   "bytes": 763359,
+   "sha256": "992eabd169187791ee1a5bb89a759d29139eaa3edc998f23d277c6eed7c7e3ac"
+  },
+  "temp-cbefs-8m.v20261212T1200Z.json": {
+   "bytes": 762609
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "sss-cbefs",
+ "title": "CBEFS surface salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T13:15:47Z",
+ "updated": "2026-12-12T01:21:18Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "sss-cbefs.json": {
+   "bytes": 774219,
+   "sha256": "9fc993dc7f92a84af1a4ba8dfa8943eb25be9f893ffbf62b7b5bb7dd223d44ff"
+  },
+  "sss-cbefs.v20261212T1200Z.json": {
+   "bytes": 773496
+  }
+ }
+}

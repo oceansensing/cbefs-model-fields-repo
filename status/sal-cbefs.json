@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "product": "sal-cbefs",
+ "title": "CBEFS salinity at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T13:15:47Z",
+ "updated": "2026-12-12T01:21:18Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "sal-cbefs-0m.json": {
+   "bytes": 774309,
+   "sha256": "632df1756628740980ea87f8c9b1f2166843d0d88924cabb0f8dcd94930a6883"
+  },
+  "sal-cbefs-0m.v20261212T1200Z.json": {
+   "bytes": 773563
+  },
+  "sal-cbefs-10m.json": {
+   "bytes": 760956,
+   "sha256": "2be8e61c2ceba3fa6b381bacc5f711a1fc8268db3832487452112054d453ad2f"
+  },
+  "sal-cbefs-10m.v20261212T1200Z.json": {
+   "bytes": 760206
+  },
+  "sal-cbefs-11m.json": {
+   "bytes": 758407,
+   "sha256": "98abce28b0cc9e65c30e02a6226fd227772a2717af48592218c8201c1c374223"
+  },
+  "sal-cbefs-11m.v20261212T1200Z.json": {
+   "bytes": 757657
+  },
+  "sal-cbefs-13m.json": {
+   "bytes": 755358,
+   "sha256": "7888ef5dd345ea357c0ef2d068e17fbdc7c03e7f7f983ae40046c4374ea9215f"
+  },
+  "sal-cbefs-13m.v20261212T1200Z.json": {
+   "bytes": 754608
+  },
+  "sal-cbefs-16m.json": {
+   "bytes": 752897,
+   "sha256": "e277bd844d775658d98f33ff24f30b76ef82ce487e0470414c7d891e9f5ed018"
+  },
+  "sal-cbefs-16m.v20261212T1200Z.json": {
+   "bytes": 752147
+  },
+  "sal-cbefs-18m.json": {
+   "bytes": 750348,
+   "sha256": "dde311e0ad8cb20117f2852b5720f529e1f480363367b950300f528a1d2b4889"
+  },
+  "sal-cbefs-18m.v20261212T1200Z.json": {
+   "bytes": 749598
+  },
+  "sal-cbefs-22m.json": {
+   "bytes": 747448,
+   "sha256": "37f8e17badc3deea477f8f217bc4111ac06229457f397b8016c8c63f38cc6f2b"
+  },
+  "sal-cbefs-22m.v20261212T1200Z.json": {
+   "bytes": 746698
+  },
+  "sal-cbefs-25m.json": {
+   "bytes": 744686,
+   "sha256": "402e14f9facac8955bf2cc5a6627e4dac1e3b50375f080c0902cf032311e4eae"
+  },
+  "sal-cbefs-25m.v20261212T1200Z.json": {
+   "bytes": 743936
+  },
+  "sal-cbefs-29m.json": {
+   "bytes": 741128,
+   "sha256": "39faee840f87ba9a90f011adf2767e412262e3e9adcae5a29b34581032aa7b38"
+  },
+  "sal-cbefs-29m.v20261212T1200Z.json": {
+   "bytes": 740378
+  },
+  "sal-cbefs-2m.json": {
+   "bytes": 773133,
+   "sha256": "50444daafbd7994a363d5a63aa70cca3d99f0d879eb0c099912a44df04e0719e"
+  },
+  "sal-cbefs-2m.v20261212T1200Z.json": {
+   "bytes": 772387
+  },
+  "sal-cbefs-34m.json": {
+   "bytes": 737914,
+   "sha256": "e7c452a6fbddc6e0cd08d5293b945b6c8507d941b1bb8682972c880cb4deab5d"
+  },
+  "sal-cbefs-34m.v20261212T1200Z.json": {
+   "bytes": 737164
+  },
+  "sal-cbefs-3m.json": {
+   "bytes": 770959,
+   "sha256": "5b001cfd9721e10988d4e12d579e130feccd32b767a80c2b2bb353ac0721d2af"
+  },
+  "sal-cbefs-3m.v20261212T1200Z.json": {
+   "bytes": 770213
+  },
+  "sal-cbefs-40m.json": {
+   "bytes": 736994,
+   "sha256": "36a7b776b659419b5352b9e8818e3208510a15de663512b932052e9303f16040"
+  },
+  "sal-cbefs-40m.v20261212T1200Z.json": {
+   "bytes": 736244
+  },
+  "sal-cbefs-4m.json": {
+   "bytes": 769472,
+   "sha256": "2dfcd6f3af88f965a71c2d80a9bedcfcb0be55e37b8088ea154d18f29c38a42e"
+  },
+  "sal-cbefs-4m.v20261212T1200Z.json": {
+   "bytes": 768726
+  },
+  "sal-cbefs-5m.json": {
+   "bytes": 767504,
+   "sha256": "1daca7670935352cbbfd53f61f439a97c3213850b5370dcac9c41b25f0c62da3"
+  },
+  "sal-cbefs-5m.v20261212T1200Z.json": {
+   "bytes": 766758
+  },
+  "sal-cbefs-6m.json": {
+   "bytes": 765245,
+   "sha256": "e1b7fa257fe32f7e7530760a89aa3728027081c92b349f166338ab6b6de5bee2"
+  },
+  "sal-cbefs-6m.v20261212T1200Z.json": {
+   "bytes": 764499
+  },
+  "sal-cbefs-8m.json": {
+   "bytes": 763155,
+   "sha256": "a292b1f98a6208cb651fe101604b753f960604964a2f3ea2f62ca298b58874b0"
+  },
+  "sal-cbefs-8m.v20261212T1200Z.json": {
+   "bytes": 762409
+  }
+ }
+}

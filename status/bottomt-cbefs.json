@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "bottomt-cbefs",
+ "title": "CBEFS bottom temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T13:15:47Z",
+ "updated": "2026-12-12T01:21:18Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "bottomt-cbefs.json": {
+   "bytes": 772867,
+   "sha256": "6ade8d8a8b74ca5dae569a07842bef40a41ca31d03a862b1b03901d49421d057"
+  },
+  "bottomt-cbefs.v20261212T1200Z.json": {
+   "bytes": 772128
+  }
+ }
+}

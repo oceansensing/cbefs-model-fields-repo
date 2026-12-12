@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "qnet-cbefs",
+ "title": "CBEFS net surface heat flux",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T13:15:47Z",
+ "updated": "2026-12-12T01:21:18Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "qnet-cbefs.json": {
+   "bytes": 826137,
+   "sha256": "e9eda49cf4fc875ed93210fb8b415fba5c7845caf9cbb3eec70fca2adf3ce31d"
+  },
+  "qnet-cbefs.v20261212T1200Z.json": {
+   "bytes": 825410
+  }
+ }
+}
