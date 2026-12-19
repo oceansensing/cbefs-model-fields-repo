@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "ssh-cbefs",
+ "title": "CBEFS water level",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T13:15:12Z",
+ "updated": "2026-12-19T01:25:33Z",
+ "hour": "2026-12-19T12:00:00Z",
+ "modelRun": "2026-12-18T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-19T12:00:00Z"
+ ],
+ "files": {
+  "ssh-cbefs.json": {
+   "bytes": 823564,
+   "sha256": "c1c4fd67a5c2fecff5435c6f94ed9023482db44bcb9a6e53c6f2671f4c6cddfa"
+  },
+  "ssh-cbefs.v20261219T1200Z.json": {
+   "bytes": 822830
+  }
+ }
+}
