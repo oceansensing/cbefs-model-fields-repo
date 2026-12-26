@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "product": "sal-cbefs",
+ "title": "CBEFS salinity at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:12:39Z",
+ "began": "2026-12-26T19:11:50Z",
+ "updated": "2026-12-26T19:12:39Z",
+ "hour": "2026-12-26T12:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-26T12:00:00Z"
+ ],
+ "files": {
+  "sal-cbefs-0m.json": {
+   "bytes": 773272,
+   "sha256": "0c87181bdc647170b67077adb6a458bdd79364e35cd66ac1c7cf58d85171599b"
+  },
+  "sal-cbefs-0m.v20261226T1200Z.json": {
+   "bytes": 772526
+  },
+  "sal-cbefs-0m.v20261227T1200Z.json": {
+   "bytes": 772345
+  },
+  "sal-cbefs-0m.v20261228T1200Z.json": {
+   "bytes": 772013
+  },
+  "sal-cbefs-10m.json": {
+   "bytes": 760828,
+   "sha256": "9192f679b74b0f5dabcec1a6182662d9edecf83b9160276a1e48eb859c022d3c"
+  },
+  "sal-cbefs-10m.v20261226T1200Z.json": {
+   "bytes": 760078
+  },
+  "sal-cbefs-10m.v20261227T1200Z.json": {
+   "bytes": 760055
+  },
+  "sal-cbefs-10m.v20261228T1200Z.json": {
+   "bytes": 760023
+  },
+  "sal-cbefs-11m.json": {
+   "bytes": 758466,
+   "sha256": "bfaf0e73f47621941eb301ee509759e1085d474a7bca58a1f352e76e5a8541ee"
+  },
+  "sal-cbefs-11m.v20261226T1200Z.json": {
+   "bytes": 757716
+  },
+  "sal-cbefs-11m.v20261227T1200Z.json": {
+   "bytes": 757705
+  },
+  "sal-cbefs-11m.v20261228T1200Z.json": {
+   "bytes": 757674
+  },
+  "sal-cbefs-13m.json": {
+   "bytes": 755349,
+   "sha256": "51177df3e1edc36714dafa7ce4a45c06db85b844900a29d29f5e8de82042f22d"
+  },
+  "sal-cbefs-13m.v20261226T1200Z.json": {
+   "bytes": 754599
+  },
+  "sal-cbefs-13m.v20261227T1200Z.json": {
+   "bytes": 754682
+  },
+  "sal-cbefs-13m.v20261228T1200Z.json": {
+   "bytes": 754575
+  },
+  "sal-cbefs-16m.json": {
+   "bytes": 752905,
+   "sha256": "a747818e6199a9186a0f79fb491038b172e34115eab521a813270eb8901298e3"
+  },
+  "sal-cbefs-16m.v20261226T1200Z.json": {
+   "bytes": 752155
+  },
+  "sal-cbefs-16m.v20261227T1200Z.json": {
+   "bytes": 752105
+  },
+  "sal-cbefs-16m.v20261228T1200Z.json": {
+   "bytes": 752096
+  },
+  "sal-cbefs-18m.json": {
+   "bytes": 750314,
+   "sha256": "c2a02f4b98b5a726f2f2881b71348c6772cf9bc1b2b7b6bac1723c0b8346f22c"
+  },
+  "sal-cbefs-18m.v20261226T1200Z.json": {
+   "bytes": 749564
+  },
+  "sal-cbefs-18m.v20261227T1200Z.json": {
+   "bytes": 749561
+  },
+  "sal-cbefs-18m.v20261228T1200Z.json": {
+   "bytes": 749525
+  },
+  "sal-cbefs-22m.json": {
+   "bytes": 747418,
+   "sha256": "94c2be6d713564e51e69bf06e79175e29eedea2428e83e83505278f64f4cacc8"
+  },
+  "sal-cbefs-22m.v20261226T1200Z.json": {
+   "bytes": 746668
+  },
+  "sal-cbefs-22m.v20261227T1200Z.json": {
+   "bytes": 746608
+  },
+  "sal-cbefs-22m.v20261228T1200Z.json": {
+   "bytes": 746707
+  },
+  "sal-cbefs-25m.json": {
+   "bytes": 744677,
+   "sha256": "ba62060983d2b408b1ef2ff4372a56745e033b362e684d904d3b0f346b4a030c"
+  },
+  "sal-cbefs-25m.v20261226T1200Z.json": {
+   "bytes": 743927
+  },
+  "sal-cbefs-25m.v20261227T1200Z.json": {
+   "bytes": 743970
+  },
+  "sal-cbefs-25m.v20261228T1200Z.json": {
+   "bytes": 743922
+  },
+  "sal-cbefs-29m.json": {
+   "bytes": 741154,
+   "sha256": "cc7c4c1c9b4dabb94289d8e01cbf214fe0825c858f2f5dae68e95ef7612772b9"
+  },
+  "sal-cbefs-29m.v20261226T1200Z.json": {
+   "bytes": 740404
+  },
+  "sal-cbefs-29m.v20261227T1200Z.json": {
+   "bytes": 740395
+  },
+  "sal-cbefs-29m.v20261228T1200Z.json": {
+   "bytes": 740387
+  },
+  "sal-cbefs-2m.json": {
+   "bytes": 772128,
+   "sha256": "27470c5f6f203dac20fe391b6c18b3719af992d892b704dc361139c7f5f677ab"
+  },
+  "sal-cbefs-2m.v20261226T1200Z.json": {
+   "bytes": 771382
+  },
+  "sal-cbefs-2m.v20261227T1200Z.json": {
+   "bytes": 771186
+  },
+  "sal-cbefs-2m.v20261228T1200Z.json": {
+   "bytes": 770742
+  },
+  "sal-cbefs-34m.json": {
+   "bytes": 737874,
+   "sha256": "d7008ab858db1dd9d3f3eddf275f14194fa425ea5c68ba54298ba0bfc2fa2c59"
+  },
+  "sal-cbefs-34m.v20261226T1200Z.json": {
+   "bytes": 737124
+  },
+  "sal-cbefs-34m.v20261227T1200Z.json": {
+   "bytes": 737157
+  },
+  "sal-cbefs-34m.v20261228T1200Z.json": {
+   "bytes": 737162
+  },
+  "sal-cbefs-3m.json": {
+   "bytes": 769971,
+   "sha256": "27dc26c2e196d24edaefff7292477b51a793384a04b9ede6051da9fdb2e99808"
+  },
+  "sal-cbefs-3m.v20261226T1200Z.json": {
+   "bytes": 769225
+  },
+  "sal-cbefs-3m.v20261227T1200Z.json": {
+   "bytes": 769051
+  },
+  "sal-cbefs-3m.v20261228T1200Z.json": {
+   "bytes": 768594
+  },
+  "sal-cbefs-40m.json": {
+   "bytes": 736994,
+   "sha256": "e2f24becd0ef616f0b20b2ef282bb02792693e6aadd4a68db3fb6a591b90be0c"
+  },
+  "sal-cbefs-40m.v20261226T1200Z.json": {
+   "bytes": 736244
+  },
+  "sal-cbefs-40m.v20261227T1200Z.json": {
+   "bytes": 736242
+  },
+  "sal-cbefs-40m.v20261228T1200Z.json": {
+   "bytes": 736243
+  },
+  "sal-cbefs-4m.json": {
+   "bytes": 768472,
+   "sha256": "257304b59fdbc779b210b97d3df798c31ff627df568b2b30301fc0c4ecc91eab"
+  },
+  "sal-cbefs-4m.v20261226T1200Z.json": {
+   "bytes": 767726
+  },
+  "sal-cbefs-4m.v20261227T1200Z.json": {
+   "bytes": 767646
+  },
+  "sal-cbefs-4m.v20261228T1200Z.json": {
+   "bytes": 767247
+  },
+  "sal-cbefs-5m.json": {
+   "bytes": 766884,
+   "sha256": "a351611b24ccd05feeb6b5f12587ef6d823bd12a1f31bc51e12cd6e8236297e3"
+  },
+  "sal-cbefs-5m.v20261226T1200Z.json": {
+   "bytes": 766138
+  },
+  "sal-cbefs-5m.v20261227T1200Z.json": {
+   "bytes": 766027
+  },
+  "sal-cbefs-5m.v20261228T1200Z.json": {
+   "bytes": 765736
+  },
+  "sal-cbefs-6m.json": {
+   "bytes": 765004,
+   "sha256": "e435f81cdc69a74f6ad576c3763621d3f8c1c602f9a739dca55650152f2160b4"
+  },
+  "sal-cbefs-6m.v20261226T1200Z.json": {
+   "bytes": 764258
+  },
+  "sal-cbefs-6m.v20261227T1200Z.json": {
+   "bytes": 764239
+  },
+  "sal-cbefs-6m.v20261228T1200Z.json": {
+   "bytes": 764025
+  },
+  "sal-cbefs-8m.json": {
+   "bytes": 762985,
+   "sha256": "7124c2f428d604c4465ddf75a49e57208b0e1681e96645cf4ae0ee2b1360102f"
+  },
+  "sal-cbefs-8m.v20261226T1200Z.json": {
+   "bytes": 762239
+  },
+  "sal-cbefs-8m.v20261227T1200Z.json": {
+   "bytes": 762101
+  },
+  "sal-cbefs-8m.v20261228T1200Z.json": {
+   "bytes": 762043
+  }
+ }
+}

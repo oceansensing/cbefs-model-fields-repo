@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "sst-cbefs",
+ "title": "CBEFS surface temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:12:39Z",
+ "began": "2026-12-26T19:11:50Z",
+ "updated": "2026-12-26T19:12:39Z",
+ "hour": "2026-12-26T12:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-26T12:00:00Z"
+ ],
+ "files": {
+  "sst-cbefs.json": {
+   "bytes": 755817,
+   "sha256": "d17297c637a617054b9ed8182d0f3a867a4765db02e035c918f3d2d60d127e89"
+  },
+  "sst-cbefs.v20261226T1200Z.json": {
+   "bytes": 755094
+  },
+  "sst-cbefs.v20261227T1200Z.json": {
+   "bytes": 752827
+  },
+  "sst-cbefs.v20261228T1200Z.json": {
+   "bytes": 754621
+  }
+ }
+}
