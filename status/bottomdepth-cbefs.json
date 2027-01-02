@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "bottomdepth-cbefs",
+ "title": "CBEFS depth of the bottom level",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T13:12:44Z",
+ "began": "2027-01-02T13:12:37Z",
+ "updated": "2027-01-02T01:15:04Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-01T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "bottomdepth-cbefs.json": {
+   "bytes": 715685,
+   "sha256": "975b978c21cb1945151e66f94fdc05eae25ce02e08ba5e001a00cd3424c1590c"
+  },
+  "bottomdepth-cbefs.v20270102T1200Z.json": {
+   "bytes": 714930
+  }
+ }
+}
